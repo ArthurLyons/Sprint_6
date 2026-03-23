@@ -1,21 +1,21 @@
+# locators/main_page_locators.py
 from selenium.webdriver.common.by import By
 
 class MainPageLocators:
-    # Кнопки заказа
-    ORDER_BUTTON_TOP = (By.XPATH, "//button[contains(text(),'Заказать')][1]")
-    ORDER_BUTTON_BOTTOM = (By.XPATH, "//button[contains(text(),'Заказать')][last()]")
+    QUESTION_1 = (By.ID, "question-1")
+    ANSWER_1 = (By.ID, "answer-1")
+    QUESTION_2 = (By.ID, "question-2")
+    ANSWER_2 = (By.ID, "answer-2")
 
-    # Логотипы
-    SAMOKAT_LOGO = (By.CLASS_NAME, "Header_LogoScooter__2H74v")
-    YANDEX_LOGO = (By.CLASS_NAME, "Header_LogoYandex__3TSOa")
-
-    # Всплывающее окно успеха
-    SUCCESS_POPUP = (By.CLASS_NAME, "Order_Modal__title__3Yh1n")
-
-    # Поля формы заказа
-    NAME_INPUT = (By.XPATH, "//input[@placeholder='* Имя']")
-    SURNAME_INPUT = (By.XPATH, "//input[@placeholder='* Фамилия']")
-    ADDRESS_INPUT = (By.XPATH, "//input[@placeholder='* Адрес: улица, дом']")
-    STATION_INPUT = (By.XPATH, "//input[@placeholder='* Станция метро']")
-    PHONE_INPUT = (By.XPATH, "//input[@placeholder='* Телефон: +7']")
-    NEXT_BUTTON = (By.XPATH, "//button[text()='Дальше']")
+    # Остальные локаторы...
+    ORDER_BUTTON_TOP = (By.XPATH, "//button[text()='Заказать']")
+    ORDER_BUTTON_BOTTOM = (By.XPATH, "(//button[text()='Заказать'])[2]")
+    NAME_INPUT = (By.ID, "name")
+    SURNAME_INPUT = (By.ID, "surname")
+    ADDRESS_INPUT = (By.ID, "address")
+    STATION_INPUT = (By.ID, "station")
+    PHONE_INPUT = (By.ID, "phone")
+    NEXT_BUTTON = (By.XPATH, "//button[text()='Далее']")
+    SUCCESS_POPUP = (By.CLASS_NAME, "success-popup")
+    SAMOKAT_LOGO = (By.CLASS_NAME, "samokat-logo")
+    YANDEX_LOGO = (By.CLASS_NAME, "yandex-logo")

@@ -1,15 +1,16 @@
-from locators.faq_page_locators import FAQPageLocators
 from pages.base_page import BasePage
+from locators.faq_page_locators import FAQPageLocators
+from urls import FAQ_PAGE
 
 class FAQPage(BasePage):
-    def click_question(self, locator):
-        """Клик по вопросу в разделе FAQ"""
-        self.click_element(locator)
+    def open(self):
+        self.driver.get(FAQ_PAGE)
 
-    def is_answer_visible(self, locator):
-        """Проверка видимости ответа"""
-        return self.is_element_visible(locator)
+    def click_question(self, question_locator):
+        self.click_element(question_locator)
 
-    def get_answer_text(self, locator):
-        """Получение текста ответа"""
-        return self.get_text(locator)
+    def is_answer_visible(self, answer_locator):
+        return self.is_element_visible(answer_locator)
+
+    def get_answer_text(self, answer_locator):
+        return self.get_element_text(answer_locator)
