@@ -4,7 +4,7 @@ from urls import FAQ_PAGE
 
 class FAQPage(BasePage):
     def open(self):
-        self.driver.get(FAQ_PAGE)
+        self.open_page(FAQ_PAGE)  # Использовали метод из BasePage
 
     def click_question(self, question_locator):
         self.click_element(question_locator)
